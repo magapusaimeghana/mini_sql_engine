@@ -20,12 +20,19 @@ The purpose of this project is to understand how SQL queries work internally.
 
 ## 3. Project Folder Structure
 mini_sql_engine/
+
 ├── cli.py # Runs the SQL command-line interface
+
 ├── parser.py # Parses SQL queries
+
 ├── engine.py # Executes parsed queries
+
 ├── data_loader.py # Loads CSV files into memory
+
 ├── users.csv # Sample users data (100 records)
+
 ├── orders.csv # Sample orders data (100 records)
+
 └── README.md
 
 ---
